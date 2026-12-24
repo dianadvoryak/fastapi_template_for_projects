@@ -1,14 +1,13 @@
-uvicorn main:app --reload  
-python src/workers/notification_worker.py  
+python3 -m venv venv  
+source venv/bin/activate  
   
+pip3 install -r requirements.txt  
+uvicorn main:app --reload  
 
 http://127.0.0.1:8000/docs  
 alembic init -t async migrations  
 alembic upgrade head
 
-
-
-pip3 freeze > requirements.txt
 
 ```  
 ДЕБАГ  
@@ -47,4 +46,5 @@ breakpoint()
 
 
 endpoints:
-<img src="src/img/docs.png">
+
+[//]: # (<img src="src/img/docs.png">)
