@@ -1,0 +1,6 @@
+/venv
+.idea
+fastapi_job_board/.git
+Thumbs.db
+.DS_Store
+/.vscode
